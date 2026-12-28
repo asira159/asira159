@@ -20,7 +20,7 @@ An AI-assisted biomedical engineering project focused on respiratory disease cla
 
 🔗 **Project Repository:** [Smart Stethoscope](https://github.com/SmartStethoscope)
 
-### 2. PicoPress – Active Compression Recovery System
+### 2. SPRYNG - wireless, active pneumatic compression calf wrap
 
 Worked on the development and improvement of an electronic pressure monitoring system for an active compression recovery device during my engineering internship at MAS Innovations.
 
