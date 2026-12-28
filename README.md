@@ -1,5 +1,5 @@
 
-# Hi, I'm Asira Abeywickrama 👋
+# Hi, I'm Donny 👋
 
 ### Electrical & Electronic Engineer | Hardware Validation | Embedded Systems | AI & Biomedical Engineering
 
